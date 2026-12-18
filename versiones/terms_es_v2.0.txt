@@ -1,0 +1,73 @@
+TÉRMINOS Y CONDICIONES DE USO DE GOALUX — Versión 2.0
+Vigentes desde el 18 de diciembre de 2026.
+
+Estos Términos son el contrato entre tú y Omar Rodrigo Huamán Rivera, persona natural con domicilio en Lima, Perú, titular de GoalUX ("nosotros"). Regulan el uso de la aplicación GoalUX para relojes Wear OS y celulares Android, sus servicios en línea y la suscripción GoalUX Pro (en conjunto, el "Servicio").
+
+Contacto: goaluxapp@gmail.com.
+
+1. ACEPTACIÓN
+1.1. Para usar el Servicio debes aceptar estos Términos y la Política de Privacidad marcando las casillas que se muestran al abrir la app por primera vez. Guardamos un registro de esa aceptación (documento, versión, fecha y hora, y dispositivo).
+1.2. Si no estás de acuerdo, no uses el Servicio y desinstala la app.
+
+2. QUIÉN PUEDE USAR GOALUX
+2.1. Si tienes menos de la edad a partir de la cual la ley de tu país te permite aceptar por tu cuenta el uso de tus datos (14 años en el Perú, 13 en EE. UU., entre 13 y 16 en la Unión Europea según el país), necesitas el permiso de tu madre, padre o tutor. Si eres menor de 18 años, tu madre, padre o tutor debe conocer y aceptar estos Términos, y autorizar cualquier compra.
+2.2. Necesitas una cuenta de Google. Eres responsable de lo que se haga con tu cuenta y de mantenerla segura.
+
+3. QUÉ ES EL SERVICIO
+3.1. GoalUX te permite registrar partidos de fútbol amateur desde el reloj o el celular (marcador, cronómetro, goles y momentos del partido), consultar tu historial y estadísticas, sincronizar tus datos entre dispositivos y compartir resultados.
+3.2. Podemos mejorar, cambiar o dejar de ofrecer funciones. Si quitamos una función incluida en Pro mientras tienes una suscripción pagada, te avisaremos con al menos 30 días de anticipación y podrás cancelarla.
+3.3. El Servicio necesita conexión a internet para sincronizar. Sin conexión puedes registrar partidos en el reloj y se sincronizan cuando vuelva la red.
+
+4. GOALUX GRATIS Y GOALUX PRO
+4.1. La versión gratuita incluye el registro de partidos y un historial y estadísticas limitados (por ejemplo, los últimos partidos y un rango de fechas acotado). Los límites vigentes se muestran en la app.
+4.2. GoalUX Pro es una suscripción de pago que amplía esas funciones (historial y estadísticas sin límite, registro de momentos del partido y las demás que se indiquen en la app).
+4.3. Compra y cobro. La suscripción se compra y se cobra a través de Google Play, con el medio de pago de tu cuenta de Google. El precio, la moneda, los impuestos y la periodicidad (mensual, anual u otra) se muestran en la pantalla de compra antes de que confirmes.
+4.4. Renovación automática. La suscripción se renueva sola al final de cada periodo, por el mismo periodo y al precio vigente, hasta que la canceles.
+4.5. Cancelación. Puedes cancelarla cuando quieras desde Google Play (Pagos y suscripciones → Suscripciones) o desde el enlace de la app. Al cancelar, conservas Pro hasta el final del periodo ya pagado y no se te cobra el siguiente. Desinstalar la app no cancela la suscripción.
+4.6. Prueba gratis. Podemos ofrecer una prueba gratis de Pro. Su duración y el precio que se cobrará después se muestran antes de aceptarla. Si no la cancelas antes de que termine, se convierte en una suscripción pagada y se cobra el primer periodo. La prueba es una por cuenta de Google; podemos negarla si detectamos que una misma persona la usa varias veces con cuentas distintas.
+4.7. Cambios de precio. Si cambiamos el precio, Google Play te avisará con anticipación según sus reglas y, cuando la ley o Google lo exijan, te pedirá que aceptes el nuevo precio. Si no lo aceptas, la suscripción no se renueva.
+4.8. Reembolsos. Los pagos se rigen por las políticas de reembolso de Google Play. Puedes pedir un reembolso a Google o escribirnos; si el Servicio no funcionó por causa nuestra, te devolveremos lo que corresponda. Nada de esto limita los derechos que te da la ley de protección al consumidor de tu país (por ejemplo, el derecho de desistimiento en la Unión Europea, según lo gestione Google Play).
+
+5. TUS DATOS Y TU CONTENIDO
+5.1. Los partidos, nombres de equipos, lugares y demás datos que registras son tuyos. Nos das permiso para guardarlos, procesarlos y mostrártelos solo para prestarte el Servicio.
+5.2. Eres responsable de lo que escribes. No escribas en los campos de texto datos de otras personas que no te hayan autorizado ni contenido ofensivo o ilegal.
+5.3. Cuando compartes un resultado, eliges tú con quién y por qué medio.
+5.4. Puedes eliminar partidos o tu cuenta completa en cualquier momento. El tratamiento de tus datos se explica en la Política de Privacidad.
+
+6. USO PERMITIDO
+No puedes: (a) usar el Servicio para fines ilegales; (b) intentar acceder a datos de otros usuarios o a nuestros sistemas sin permiso; (c) copiar, modificar, descompilar o hacer ingeniería inversa de la app, salvo lo que la ley permita; (d) evadir los límites de la versión gratuita o de la prueba gratis, ni las verificaciones de compra; (e) sobrecargar o afectar el funcionamiento del Servicio; (f) revender el Servicio.
+
+7. SUSPENSIÓN Y TERMINACIÓN
+7.1. Puedes dejar de usar el Servicio y eliminar tu cuenta cuando quieras.
+7.2. Podemos suspender o cerrar tu cuenta si incumples gravemente estos Términos (por ejemplo, fraude en compras o abuso de la prueba gratis), o si lo exige la ley. Salvo urgencia o mandato legal, te avisaremos antes y te explicaremos el motivo; puedes responder a goaluxapp@gmail.com.
+7.3. Si cerramos tu cuenta sin que hayas incumplido estos Términos, te devolveremos la parte proporcional de la suscripción pagada no usada.
+
+8. SALUD Y SEGURIDAD
+GoalUX es una herramienta para registrar partidos. No es un dispositivo médico ni de entrenamiento. Haces deporte bajo tu propia responsabilidad: consulta a un profesional de salud si tienes dudas sobre tu condición física. Usa el reloj de forma que no ponga en riesgo a ti ni a otros jugadores, y respeta las reglas de tu cancha o liga sobre su uso.
+
+9. PROPIEDAD INTELECTUAL
+9.1. La app, su código, diseño, logo y el nombre GoalUX nos pertenecen o tenemos licencia para usarlos. Te damos una licencia personal, no exclusiva, intransferible y revocable para usar la app en tus dispositivos mientras cumplas estos Términos.
+9.2. La app incluye software de código abierto, que se rige por sus propias licencias (ver "Licencias" en la app).
+9.3. Google Play, Wear OS y Android son marcas de Google LLC. GoalUX no está patrocinada ni avalada por Google.
+
+10. DISPONIBILIDAD Y RESPONSABILIDAD
+10.1. Trabajamos para que el Servicio funcione bien y tus datos estén seguros, pero no podemos garantizar que funcione siempre sin interrupciones ni errores (por ejemplo, por fallas de red, del dispositivo o de proveedores).
+10.2. Te recomendamos revisar que tus partidos se hayan sincronizado. No respondemos por la pérdida de datos que aún no se sincronizaron y estaban solo en un dispositivo que se perdió, se dañó o se restableció.
+10.3. En la medida que la ley lo permita, nuestra responsabilidad total frente a ti por cualquier reclamo relacionado con el Servicio se limita al mayor de estos montos: lo que nos pagaste en los 12 meses anteriores al hecho, o USD 10.
+10.4. Nada en estos Términos excluye ni limita nuestra responsabilidad por dolo o culpa grave, ni los derechos que la ley te reconoce como consumidor y que no se pueden renunciar (en el Perú, el Código de Protección y Defensa del Consumidor, Ley N.° 29571).
+
+11. CAMBIOS A ESTOS TÉRMINOS
+Podemos actualizar estos Términos. Publicaremos la nueva versión con su fecha. Si el cambio es importante, te lo mostraremos en la app con al menos 15 días de anticipación y te pediremos que lo aceptes; si no lo aceptas, puedes eliminar tu cuenta y cancelar tu suscripción. Las versiones anteriores quedan publicadas en omarrhr.github.io/goalux-legal.
+
+12. RECLAMOS Y SOLUCIÓN DE CONFLICTOS
+12.1. Si tienes un problema, escríbenos primero a goaluxapp@gmail.com. Te respondemos en un máximo de 3 días hábiles y, si es un reclamo, lo resolvemos en un máximo de 15 días hábiles. Si vives en el Perú, también puedes presentar tu reclamo ante el INDECOPI.
+12.2. Estos Términos se rigen por las leyes del Perú. Los conflictos se someten a los jueces de Lima, Perú, sin perjuicio de que, si eres consumidor, puedas acudir al INDECOPI o a los tribunales y autoridades de tu país de residencia cuando la ley de tu país te dé ese derecho.
+
+13. OTRAS DISPOSICIONES
+13.1. Si un punto de estos Términos resulta inválido, el resto sigue vigente.
+13.2. Que no ejerzamos un derecho no significa que renunciemos a él.
+13.3. No puedes ceder este contrato sin nuestro permiso; nosotros podemos cederlo a quien continúe el Servicio, avisándote antes.
+13.4. Estos Términos y la Política de Privacidad son el acuerdo completo entre tú y nosotros sobre el Servicio.
+
+14. IDIOMA
+Estos Términos pueden ofrecerse traducidos. Si hay diferencias entre versiones, prevalece la versión en español.
