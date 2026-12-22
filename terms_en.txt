@@ -1,5 +1,5 @@
-GOALUX TERMS OF USE — Version 2.0
-Effective as of December 18, 2026.
+GOALUX TERMS OF USE — Version 2.1
+Effective as of December 22, 2026.
 
 These Terms are the agreement between you and Omar Rodrigo Huamán Rivera, an individual domiciled in Lima, Peru, owner of GoalUX ("we" or "us"). They govern the use of the GoalUX app for Wear OS watches and Android phones, its online services and the GoalUX Pro subscription (together, the "Service").
 
@@ -16,7 +16,7 @@ Contact: goaluxapp@gmail.com.
 3. WHAT THE SERVICE IS
 3.1. GoalUX lets you record amateur football (soccer) matches from your watch or phone (score, timer, goals and match moments), check your history and statistics, sync your data between devices and share results.
 3.2. We may improve, change or stop offering features. If we remove a feature included in Pro while you have a paid subscription, we will notify you at least 30 days in advance and you may cancel it.
-3.3. The Service needs an internet connection to sync. Without a connection you can record matches on the watch, and they sync when the network is back.
+3.3. The Service needs an internet connection to sync. Without a connection you can record matches on the watch and on the phone, and they sync when the network is back.
 
 4. GOALUX FREE AND GOALUX PRO
 4.1. The free version includes match recording and limited history and statistics (for example, the latest matches and a limited date range). The current limits are shown in the app.
@@ -30,7 +30,7 @@ Contact: goaluxapp@gmail.com.
 
 5. YOUR DATA AND YOUR CONTENT
 5.1. The matches, team names, places and other data you record are yours. You allow us to store, process and show them to you only to provide the Service.
-5.2. You are responsible for what you write. Do not enter in text fields data about other people who have not authorized it, or offensive or illegal content.
+5.2. You are responsible for what you write. Do not enter in text fields data about other people who have not authorized it, or offensive or illegal content. The player's name is optional and can be a nickname; if it is a minor's, you must be their parent or guardian, or have their permission.
 5.3. When you share a result, you choose with whom and through which channel.
 5.4. You can delete matches or your whole account at any time. How we handle your data is explained in the Privacy Policy.
 

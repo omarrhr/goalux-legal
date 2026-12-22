@@ -1,5 +1,5 @@
-TÉRMINOS Y CONDICIONES DE USO DE GOALUX — Versión 2.0
-Vigentes desde el 18 de diciembre de 2026.
+TÉRMINOS Y CONDICIONES DE USO DE GOALUX — Versión 2.1
+Vigentes desde el 22 de diciembre de 2026.
 
 Estos Términos son el contrato entre tú y Omar Rodrigo Huamán Rivera, persona natural con domicilio en Lima, Perú, titular de GoalUX ("nosotros"). Regulan el uso de la aplicación GoalUX para relojes Wear OS y celulares Android, sus servicios en línea y la suscripción GoalUX Pro (en conjunto, el "Servicio").
 
@@ -16,7 +16,7 @@ Contacto: goaluxapp@gmail.com.
 3. QUÉ ES EL SERVICIO
 3.1. GoalUX te permite registrar partidos de fútbol amateur desde el reloj o el celular (marcador, cronómetro, goles y momentos del partido), consultar tu historial y estadísticas, sincronizar tus datos entre dispositivos y compartir resultados.
 3.2. Podemos mejorar, cambiar o dejar de ofrecer funciones. Si quitamos una función incluida en Pro mientras tienes una suscripción pagada, te avisaremos con al menos 30 días de anticipación y podrás cancelarla.
-3.3. El Servicio necesita conexión a internet para sincronizar. Sin conexión puedes registrar partidos en el reloj y se sincronizan cuando vuelva la red.
+3.3. El Servicio necesita conexión a internet para sincronizar. Sin conexión puedes registrar partidos en el reloj y en el celular, y se sincronizan cuando vuelva la red.
 
 4. GOALUX GRATIS Y GOALUX PRO
 4.1. La versión gratuita incluye el registro de partidos y un historial y estadísticas limitados (por ejemplo, los últimos partidos y un rango de fechas acotado). Los límites vigentes se muestran en la app.
@@ -30,7 +30,7 @@ Contacto: goaluxapp@gmail.com.
 
 5. TUS DATOS Y TU CONTENIDO
 5.1. Los partidos, nombres de equipos, lugares y demás datos que registras son tuyos. Nos das permiso para guardarlos, procesarlos y mostrártelos solo para prestarte el Servicio.
-5.2. Eres responsable de lo que escribes. No escribas en los campos de texto datos de otras personas que no te hayan autorizado ni contenido ofensivo o ilegal.
+5.2. Eres responsable de lo que escribes. No escribas en los campos de texto datos de otras personas que no te hayan autorizado ni contenido ofensivo o ilegal. El nombre del jugador es opcional y puede ser un apodo; si es de un menor, necesitas ser su madre, padre o tutor, o tener su permiso.
 5.3. Cuando compartes un resultado, eliges tú con quién y por qué medio.
 5.4. Puedes eliminar partidos o tu cuenta completa en cualquier momento. El tratamiento de tus datos se explica en la Política de Privacidad.
 

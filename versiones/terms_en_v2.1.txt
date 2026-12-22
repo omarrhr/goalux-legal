@@ -1,0 +1,73 @@
+GOALUX TERMS OF USE — Version 2.1
+Effective as of December 22, 2026.
+
+These Terms are the agreement between you and Omar Rodrigo Huamán Rivera, an individual domiciled in Lima, Peru, owner of GoalUX ("we" or "us"). They govern the use of the GoalUX app for Wear OS watches and Android phones, its online services and the GoalUX Pro subscription (together, the "Service").
+
+Contact: goaluxapp@gmail.com.
+
+1. ACCEPTANCE
+1.1. To use the Service you must accept these Terms and the Privacy Policy by ticking the boxes shown when you open the app for the first time. We keep a record of that acceptance (document, version, date and time, and device).
+1.2. If you do not agree, do not use the Service and uninstall the app.
+
+2. WHO CAN USE GOALUX
+2.1. If you are younger than the age at which the law of your country allows you to consent on your own to the use of your data (14 in Peru, 13 in the United States, between 13 and 16 in the European Union depending on the country), you need permission from your parent or guardian. If you are under 18, your parent or guardian must know and accept these Terms, and authorize any purchase.
+2.2. You need a Google account. You are responsible for what is done with your account and for keeping it secure.
+
+3. WHAT THE SERVICE IS
+3.1. GoalUX lets you record amateur football (soccer) matches from your watch or phone (score, timer, goals and match moments), check your history and statistics, sync your data between devices and share results.
+3.2. We may improve, change or stop offering features. If we remove a feature included in Pro while you have a paid subscription, we will notify you at least 30 days in advance and you may cancel it.
+3.3. The Service needs an internet connection to sync. Without a connection you can record matches on the watch and on the phone, and they sync when the network is back.
+
+4. GOALUX FREE AND GOALUX PRO
+4.1. The free version includes match recording and limited history and statistics (for example, the latest matches and a limited date range). The current limits are shown in the app.
+4.2. GoalUX Pro is a paid subscription that extends those features (unlimited history and statistics, recording of match moments and the others shown in the app).
+4.3. Purchase and billing. The subscription is bought and billed through Google Play, with the payment method of your Google account. The price, currency, taxes and billing period (monthly, yearly or other) are shown on the purchase screen before you confirm.
+4.4. Automatic renewal. The subscription renews automatically at the end of each period, for the same period and at the current price, until you cancel it.
+4.5. Cancellation. You can cancel at any time from Google Play (Payments & subscriptions → Subscriptions) or from the link in the app. When you cancel, you keep Pro until the end of the period already paid and you are not charged for the next one. Uninstalling the app does not cancel the subscription.
+4.6. Free trial. We may offer a free trial of Pro. Its length and the price charged afterwards are shown before you accept it. If you do not cancel before it ends, it becomes a paid subscription and the first period is charged. The trial is one per Google account; we may refuse it if we detect that the same person uses it several times with different accounts.
+4.7. Price changes. If we change the price, Google Play will notify you in advance according to its rules and, where the law or Google requires it, will ask you to accept the new price. If you do not accept it, the subscription does not renew.
+4.8. Refunds. Payments are governed by Google Play's refund policies. You can ask Google for a refund or write to us; if the Service did not work because of us, we will refund what is due. None of this limits the rights that consumer protection law in your country gives you (for example, the right of withdrawal in the European Union, as handled by Google Play).
+
+5. YOUR DATA AND YOUR CONTENT
+5.1. The matches, team names, places and other data you record are yours. You allow us to store, process and show them to you only to provide the Service.
+5.2. You are responsible for what you write. Do not enter in text fields data about other people who have not authorized it, or offensive or illegal content. The player's name is optional and can be a nickname; if it is a minor's, you must be their parent or guardian, or have their permission.
+5.3. When you share a result, you choose with whom and through which channel.
+5.4. You can delete matches or your whole account at any time. How we handle your data is explained in the Privacy Policy.
+
+6. PERMITTED USE
+You may not: (a) use the Service for illegal purposes; (b) try to access other users' data or our systems without permission; (c) copy, modify, decompile or reverse engineer the app, except as permitted by law; (d) get around the limits of the free version or the free trial, or the purchase checks; (e) overload or disrupt the Service; (f) resell the Service.
+
+7. SUSPENSION AND TERMINATION
+7.1. You can stop using the Service and delete your account whenever you want.
+7.2. We may suspend or close your account if you seriously breach these Terms (for example, purchase fraud or abuse of the free trial), or if the law requires it. Except in urgent cases or when required by law, we will notify you beforehand and explain the reason; you can reply to goaluxapp@gmail.com.
+7.3. If we close your account without you having breached these Terms, we will refund the unused part of the paid subscription.
+
+8. HEALTH AND SAFETY
+GoalUX is a tool to record matches. It is not a medical or training device. You play sports at your own risk: ask a health professional if you have doubts about your physical condition. Use the watch in a way that does not put you or other players at risk, and follow the rules of your pitch or league about its use.
+
+9. INTELLECTUAL PROPERTY
+9.1. The app, its code, design, logo and the GoalUX name belong to us or are licensed to us. We grant you a personal, non-exclusive, non-transferable and revocable license to use the app on your devices while you comply with these Terms.
+9.2. The app includes open-source software, governed by its own licenses (see "Licenses" in the app).
+9.3. Google Play, Wear OS and Android are trademarks of Google LLC. GoalUX is not sponsored or endorsed by Google.
+
+10. AVAILABILITY AND LIABILITY
+10.1. We work to keep the Service running well and your data secure, but we cannot guarantee that it will always work without interruptions or errors (for example, because of network, device or provider failures).
+10.2. We recommend checking that your matches have synced. We are not responsible for the loss of data that had not synced yet and was only on a device that was lost, damaged or reset.
+10.3. To the extent permitted by law, our total liability to you for any claim related to the Service is limited to the greater of these amounts: what you paid us in the 12 months before the event, or USD 10.
+10.4. Nothing in these Terms excludes or limits our liability for fraud or gross negligence, or the consumer rights that the law gives you and that cannot be waived (in Peru, the Consumer Protection and Defense Code, Law No. 29571).
+
+11. CHANGES TO THESE TERMS
+We may update these Terms. We will publish the new version with its date. If the change is important, we will show it to you in the app at least 15 days in advance and ask you to accept it; if you do not accept it, you can delete your account and cancel your subscription. Previous versions remain published at omarrhr.github.io/goalux-legal.
+
+12. CLAIMS AND DISPUTE RESOLUTION
+12.1. If you have a problem, write to us first at goaluxapp@gmail.com. We reply within 3 business days at most and, if it is a complaint, we resolve it within 15 business days at most. If you live in Peru, you can also file your complaint with INDECOPI.
+12.2. These Terms are governed by the laws of Peru. Disputes are submitted to the courts of Lima, Peru, without prejudice to your right, as a consumer, to go to INDECOPI or to the courts and authorities of your country of residence when the law of your country gives you that right.
+
+13. OTHER PROVISIONS
+13.1. If any part of these Terms is found invalid, the rest remains in force.
+13.2. Not exercising a right does not mean we waive it.
+13.3. You may not assign this agreement without our permission; we may assign it to whoever continues the Service, notifying you beforehand.
+13.4. These Terms and the Privacy Policy are the entire agreement between you and us about the Service.
+
+14. LANGUAGE
+These Terms may be offered in translation. If there are differences between versions, the Spanish version prevails.
