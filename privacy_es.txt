@@ -1,5 +1,5 @@
-POLÍTICA DE PRIVACIDAD DE GOALUX — Versión 2.1
-Vigente desde el 22 de diciembre de 2026.
+POLÍTICA DE PRIVACIDAD DE GOALUX — Versión 2.2
+Vigente desde el 23 de diciembre de 2026.
 
 Esta política explica qué datos personales trata la aplicación GoalUX (para relojes Wear OS y celulares Android), para qué, con quién se comparten, cuánto tiempo se guardan y cómo puedes ejercer tus derechos. Está escrita para que se entienda; si algo no queda claro, escríbenos.
 
@@ -18,7 +18,7 @@ b) Datos de tus partidos: equipos, marcador, tus goles, duración, fecha y hora,
 
 c) Preferencias de la app: nombres de equipo por defecto, el nombre del jugador (opcional: puede ser un apodo, y puedes borrarlo cuando quieras), qué datos incluir al compartir, idioma y ajustes similares.
 
-d) Datos del dispositivo: un identificador del dispositivo generado por la app, el tipo de dispositivo (reloj o celular), la versión de la app y la fecha de último uso. Mientras registras un partido, también qué dispositivo lo tiene en curso y desde cuándo (sin el marcador ni los eventos).
+d) Datos del dispositivo: un identificador generado por la app a partir del que Android le asigna (no guardamos el original), el tipo de dispositivo (reloj o celular), el modelo, la versión de la app y la fecha de último uso. Mientras registras un partido, también qué dispositivo lo tiene en curso y desde cuándo (sin el marcador ni los eventos).
 
 e) Datos de tu suscripción Pro: si tienes Pro, el producto, las fechas de la prueba gratis y del periodo pagado, si se renueva automáticamente y el comprobante (token) de compra que entrega Google Play. No recibimos ni guardamos los datos de tu tarjeta ni de tu medio de pago: los gestiona Google Play.
 
@@ -32,6 +32,7 @@ No tratamos datos sensibles (salud, origen, ideología, etc.). La app no mide fr
 
 4. PARA QUÉ LOS USAMOS Y CON QUÉ BASE LEGAL
 - Darte el servicio: iniciar sesión, guardar tus partidos, mostrar historial y estadísticas, sincronizar reloj y celular, y avisarte si ya tienes un partido en curso en otro dispositivo. Datos: a, b, c, d. Base legal: ejecución del contrato (los Términos que aceptas).
+- Mostrarte en qué relojes y celulares está abierta tu cuenta y permitirte cerrar la sesión en ellos. Datos: a, d. Base legal: ejecución del contrato e interés legítimo en proteger tu cuenta.
 - Gestionar tu suscripción Pro y la prueba gratis, y evitar que la prueba se use más de una vez. Datos: a, e. Base legal: ejecución del contrato.
 - Probar que aceptaste los Términos y esta Política. Datos: a, f. Base legal: cumplimiento de obligaciones legales e interés legítimo en poder defendernos de reclamos.
 - Detectar y corregir errores, y mantener la seguridad (incluido suspender cuentas que abusen del servicio). Datos: d, g. Base legal: interés legítimo en que la app funcione y sea segura.
