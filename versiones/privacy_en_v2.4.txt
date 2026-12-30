@@ -1,0 +1,75 @@
+GOALUX PRIVACY POLICY — Version 2.4
+Effective as of December 29, 2026.
+
+This policy explains what personal data the GoalUX app (Wear OS watches and Android phones) processes, what for, who it is shared with, how long it is kept and what rights you have. If something is unclear, write to us.
+
+1. WHO IS THE CONTROLLER
+Omar Rodrigo Huamán Rivera, an individual domiciled in Lima, Peru ("we" or "GoalUX"). Contact: goaluxapp@gmail.com.
+
+2. LAWS WE APPLY
+Peru's Personal Data Protection Law No. 29733 and its Regulations (Supreme Decree No. 016-2024-JUS); the General Data Protection Regulation (GDPR) if you live in the European Union or the European Economic Area; and any other data protection laws that apply to you in your country.
+
+3. WHAT DATA WE PROCESS
+- Account: the basic data of your Google profile (name, email, identifier and profile picture), which we receive when you sign in. We do not receive your password.
+- Matches: what you record or write about your matches, and what is needed to send them to other players, receive them and combine them.
+- Preferences: your app settings, including the player's name, which is optional and can be a nickname.
+- Device: an identifier, the type and model, the app version and basic usage data, such as the last connection.
+- Subscription: the status and dates of GoalUX Pro and the purchase receipt. We do not receive your card or payment method details: Google Play handles them.
+- Legal and technical records: your acceptance of these documents and the app's error reports.
+
+We do not use your GPS location or process sensitive data, such as health data.
+
+4. WHAT WE USE IT FOR AND ON WHAT LEGAL BASIS
+- Providing the service: saving, syncing, showing and sharing your matches, and managing your account, devices and subscription. Legal basis: performance of the contract (the Terms you accept).
+- Keeping the app secure, fixing errors and preventing abuse. Legal basis: legitimate interest.
+- Complying with the law and being able to respond to a claim. Legal basis: legal obligation and legitimate interest.
+- Sending you notifications on the device and answering what you write to us. Legal basis: your consent, which you can withdraw at any time.
+
+We do not use your data for advertising, we do not sell or rent it, and we do not make automated decisions with legal effects on you.
+
+5. WHO IT IS SHARED WITH
+With the providers that make the app work, only for that purpose:
+
+- Supabase Inc. (USA): database, sign-in and storage.
+- Functional Software Inc. — Sentry (USA): error reports.
+- Google LLC (USA): sign-in and subscription billing. Its own policy also applies (policies.google.com/privacy).
+- GitHub Inc. (USA): hosts our web pages and receives technical connection data from whoever opens them, such as the IP address. It also stores encrypted backups, which GitHub cannot read.
+
+With the people you choose, when you share. If you send a match, anyone who has the link or the code can see the match data you chose to include and the name you appear under. Whoever receives it can save it to their account: that copy becomes theirs (see section 7). If you save a match sent to you, the sender can see your name and which team you played for. What you share through other apps is governed by those apps' terms.
+
+With the authorities, when the law requires it.
+
+6. INTERNATIONAL TRANSFERS
+Our providers are in the United States, so your data is stored outside Peru and the European Union. We work with providers that offer adequate safeguards, such as the European Commission's standard contractual clauses or the EU-U.S. Data Privacy Framework, where applicable.
+
+7. HOW LONG WE KEEP IT
+- Your data: while you have the account. If you delete it, it is erased from our servers within 30 days at most.
+- Copies saved by others: matches you sent and someone else saved are part of their history. They are kept, with the name you appear under, even if you stop sharing, delete the match or delete your account. You choose that name: your first name or a nickname is enough. When you delete your account you can choose to have it removed from them; afterwards this is no longer possible.
+- Images and links for sharing: they stop being available after a short time.
+- Proof that you accepted these documents: 5 years after you delete the account, without your name or email: only internal codes.
+- Error reports: up to 90 days.
+- Purchases: Google Play keeps its own record under its policy.
+- What is stored on your watch or phone: until you delete it, delete your account or uninstall the app.
+
+8. YOUR RIGHTS
+You can exercise free of charge your rights of access, rectification, erasure and objection and, if the GDPR applies to you, also portability, restriction and withdrawal of your consent.
+
+- Delete your account: from the app (Account → Delete account) or at omarrhr.github.io/goalux-legal/delete-account.html.
+- Correct or delete your matches: from the app.
+- Any other right: write to goaluxapp@gmail.com from your account's email. We reply within 20 business days at most (in the EU, one month).
+
+If you are not satisfied, you can complain to Peru's National Authority for Personal Data Protection (www.gob.pe/anpd) or, if you live in the EU, to the data protection authority of your country.
+
+9. SECURITY
+Communication with our servers is encrypted, and each account can only access its own data and what other people share with it. No system is 100% secure: if an incident affects your data, we will notify the authority and those affected within the time limits required by law.
+
+10. MINORS
+GoalUX is not specially aimed at children. If you are younger than the age your country's law requires to give consent (14 in Peru, 13 in the United States, between 13 and 16 in the European Union depending on the country), you need permission from your parent or guardian. If you believe a minor gave us data without that permission, write to us and we will delete it.
+
+If you record a minor's matches, you must be their parent or guardian, or have their permission. We recommend using a nickname, especially if you are going to share the match.
+
+11. CHANGES TO THIS POLICY
+We will publish each new version with its date. If the change is important, we will show it to you in the app and ask you to confirm that you have read it. Previous versions remain published at omarrhr.github.io/goalux-legal.
+
+12. LANGUAGE
+If there are differences between translations, the Spanish version prevails.

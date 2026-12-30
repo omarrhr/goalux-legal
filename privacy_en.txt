@@ -1,4 +1,4 @@
-GOALUX PRIVACY POLICY — Version 2.3
+GOALUX PRIVACY POLICY — Version 2.4
 Effective as of December 29, 2026.
 
 This policy explains what personal data the GoalUX app (Wear OS watches and Android phones) processes, what for, who it is shared with, how long it is kept and what rights you have. If something is unclear, write to us.
@@ -33,7 +33,7 @@ With the providers that make the app work, only for that purpose:
 - Supabase Inc. (USA): database, sign-in and storage.
 - Functional Software Inc. — Sentry (USA): error reports.
 - Google LLC (USA): sign-in and subscription billing. Its own policy also applies (policies.google.com/privacy).
-- GitHub Inc. (USA): hosts our web pages and receives technical connection data from whoever opens them, such as the IP address.
+- GitHub Inc. (USA): hosts our web pages and receives technical connection data from whoever opens them, such as the IP address. It also stores encrypted backups, which GitHub cannot read.
 
 With the people you choose, when you share. If you send a match, anyone who has the link or the code can see the match data you chose to include and the name you appear under. Whoever receives it can save it to their account: that copy becomes theirs (see section 7). If you save a match sent to you, the sender can see your name and which team you played for. What you share through other apps is governed by those apps' terms.
 
@@ -69,7 +69,7 @@ GoalUX is not specially aimed at children. If you are younger than the age your 
 If you record a minor's matches, you must be their parent or guardian, or have their permission. We recommend using a nickname, especially if you are going to share the match.
 
 11. CHANGES TO THIS POLICY
-We will publish each new version with its date. If the change is important, we will show it to you in the app and ask you to accept it. Previous versions remain published at omarrhr.github.io/goalux-legal.
+We will publish each new version with its date. If the change is important, we will show it to you in the app and ask you to confirm that you have read it. Previous versions remain published at omarrhr.github.io/goalux-legal.
 
 12. LANGUAGE
 If there are differences between translations, the Spanish version prevails.

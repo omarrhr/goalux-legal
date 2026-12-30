@@ -1,0 +1,75 @@
+POLÍTICA DE PRIVACIDAD DE GOALUX — Versión 2.4
+Vigente desde el 29 de diciembre de 2026.
+
+Esta política explica qué datos personales trata la aplicación GoalUX (relojes Wear OS y celulares Android), para qué, con quién se comparten, cuánto tiempo se guardan y qué derechos tienes. Si algo no queda claro, escríbenos.
+
+1. QUIÉN ES EL RESPONSABLE
+Omar Rodrigo Huamán Rivera, persona natural con domicilio en Lima, Perú ("nosotros" o "GoalUX"). Contacto: goaluxapp@gmail.com.
+
+2. NORMAS QUE APLICAMOS
+La Ley N.° 29733, Ley de Protección de Datos Personales del Perú, y su Reglamento (Decreto Supremo N.° 016-2024-JUS); el Reglamento General de Protección de Datos (RGPD) si vives en la Unión Europea o el Espacio Económico Europeo; y las demás leyes de protección de datos que te apliquen según tu país.
+
+3. QUÉ DATOS TRATAMOS
+- Cuenta: los datos básicos de tu perfil de Google (nombre, correo, identificador y foto de perfil), que recibimos al iniciar sesión. No recibimos tu contraseña.
+- Partidos: lo que registras o escribes sobre tus partidos, y lo necesario para enviarlos a otros jugadores, recibirlos y combinarlos.
+- Preferencias: tus ajustes de la app, incluido el nombre del jugador, que es opcional y puede ser un apodo.
+- Dispositivo: un identificador, el tipo y modelo, la versión de la app y datos básicos de uso, como la última conexión.
+- Suscripción: el estado y las fechas de GoalUX Pro y el comprobante de compra. No recibimos los datos de tu tarjeta ni de tu medio de pago: los gestiona Google Play.
+- Registros legales y técnicos: la aceptación de estos documentos y los informes de errores de la app.
+
+No usamos tu ubicación GPS ni tratamos datos sensibles, como los de salud.
+
+4. PARA QUÉ LOS USAMOS Y CON QUÉ BASE LEGAL
+- Darte el servicio: guardar, sincronizar, mostrar y compartir tus partidos, y gestionar tu cuenta, tus dispositivos y tu suscripción. Base legal: ejecución del contrato (los Términos que aceptas).
+- Mantener la app segura, corregir errores y evitar abusos. Base legal: interés legítimo.
+- Cumplir la ley y poder responder ante un reclamo. Base legal: obligación legal e interés legítimo.
+- Enviarte avisos en el dispositivo y responder lo que nos escribas. Base legal: tu consentimiento, que puedes retirar cuando quieras.
+
+No usamos tus datos para publicidad, no los vendemos ni alquilamos, y no tomamos decisiones automatizadas con efectos legales sobre ti.
+
+5. CON QUIÉN SE COMPARTEN
+Con los proveedores que hacen funcionar la app, solo para ese fin:
+
+- Supabase Inc. (EE. UU.): base de datos, inicio de sesión y almacenamiento.
+- Functional Software Inc. — Sentry (EE. UU.): informes de errores.
+- Google LLC (EE. UU.): inicio de sesión y cobro de suscripciones. También aplica su propia política (policies.google.com/privacy).
+- GitHub Inc. (EE. UU.): aloja nuestras páginas web y recibe los datos técnicos de la conexión de quien las abre, como la dirección IP. También guarda copias de seguridad cifradas, que GitHub no puede leer.
+
+Con las personas que tú elijas, cuando compartes. Si envías un partido, quien tenga el enlace o el código puede ver los datos del partido que elegiste incluir y el nombre con el que apareces. Quien lo recibe puede guardarlo en su cuenta: esa copia pasa a ser suya (ver punto 7). Si guardas un partido que te enviaron, quien lo envió puede ver tu nombre y con qué equipo jugaste. Lo que compartes por otras aplicaciones se rige por las condiciones de esas aplicaciones.
+
+Con las autoridades, cuando la ley lo exija.
+
+6. TRANSFERENCIAS INTERNACIONALES
+Nuestros proveedores están en Estados Unidos, por lo que tus datos se guardan fuera del Perú y de la Unión Europea. Trabajamos con proveedores que ofrecen garantías adecuadas, como las cláusulas contractuales tipo de la Comisión Europea o el Marco de Privacidad de Datos UE-EE. UU., cuando corresponda.
+
+7. CUÁNTO TIEMPO LOS GUARDAMOS
+- Tus datos: mientras tengas la cuenta. Si la eliminas, se borran de nuestros servidores en un máximo de 30 días.
+- Copias que otros guardaron: los partidos que enviaste y otra persona guardó son parte de su historial. Se conservan, con el nombre con el que apareces, aunque dejes de compartir, elimines el partido o borres tu cuenta. Ese nombre lo eliges tú: basta tu nombre de pila o un apodo. Al eliminar tu cuenta puedes elegir que lo quitemos de ellas; después ya no será posible.
+- Imágenes y enlaces para compartir: dejan de estar disponibles tras un tiempo corto.
+- Prueba de que aceptaste estos documentos: 5 años desde que borras la cuenta, sin tu nombre ni tu correo: solo códigos internos.
+- Informes de errores: hasta 90 días.
+- Compras: Google Play conserva su propio registro según su política.
+- Lo guardado en tu reloj o celular: hasta que lo borres, elimines tu cuenta o desinstales la app.
+
+8. TUS DERECHOS
+Puedes ejercer gratis tus derechos de acceso, rectificación, cancelación y oposición y, si te aplica el RGPD, también los de portabilidad, limitación y a retirar tu consentimiento.
+
+- Eliminar tu cuenta: desde la app (Cuenta → Eliminar cuenta) o en omarrhr.github.io/goalux-legal/delete-account.html.
+- Corregir o eliminar tus partidos: desde la app.
+- Cualquier otro derecho: escribe a goaluxapp@gmail.com desde el correo de tu cuenta. Respondemos en un máximo de 20 días hábiles (en la UE, un mes).
+
+Si no estás conforme, puedes reclamar ante la Autoridad Nacional de Protección de Datos Personales del Perú (www.gob.pe/anpd) o, si vives en la UE, ante la autoridad de protección de datos de tu país.
+
+9. SEGURIDAD
+La comunicación con nuestros servidores va cifrada y cada cuenta solo puede acceder a sus datos y a lo que otras personas le compartan. Ningún sistema es 100 % seguro: si un incidente afecta tus datos, avisaremos a la autoridad y a los afectados en los plazos que exige la ley.
+
+10. MENORES DE EDAD
+GoalUX no está dirigida especialmente a niños. Si no tienes la edad que la ley de tu país exige para dar tu consentimiento (14 años en el Perú, 13 en EE. UU., entre 13 y 16 en la Unión Europea según el país), necesitas el permiso de tu madre, padre o tutor. Si crees que un menor nos dio datos sin ese permiso, escríbenos y los borraremos.
+
+Si registras los partidos de un menor, necesitas ser su madre, padre o tutor, o tener su permiso. Recomendamos usar un apodo, sobre todo si vas a compartir el partido.
+
+11. CAMBIOS A ESTA POLÍTICA
+Publicaremos cada versión nueva con su fecha. Si el cambio es importante, te lo mostraremos en la app y te pediremos que confirmes que lo leíste. Las versiones anteriores quedan publicadas en omarrhr.github.io/goalux-legal.
+
+12. IDIOMA
+Si hay diferencias entre las traducciones, prevalece la versión en español.

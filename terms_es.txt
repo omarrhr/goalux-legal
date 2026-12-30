@@ -1,4 +1,4 @@
-TÉRMINOS Y CONDICIONES DE USO DE GOALUX — Versión 2.2
+TÉRMINOS Y CONDICIONES DE USO DE GOALUX — Versión 2.3
 Vigentes desde el 29 de diciembre de 2026.
 
 Estos Términos son el contrato entre tú y Omar Rodrigo Huamán Rivera, persona natural con domicilio en Lima, Perú, titular de GoalUX ("nosotros"). Regulan el uso de la aplicación GoalUX para relojes Wear OS y celulares Android, sus servicios en línea y la suscripción GoalUX Pro (en conjunto, el "Servicio").
@@ -6,7 +6,7 @@ Estos Términos son el contrato entre tú y Omar Rodrigo Huamán Rivera, persona
 Contacto: goaluxapp@gmail.com.
 
 1. ACEPTACIÓN
-1.1. Para usar el Servicio debes aceptar estos Términos y la Política de Privacidad marcando las casillas que se muestran al abrir la app por primera vez. Guardamos un registro de esa aceptación (documento, versión, fecha y hora, y dispositivo).
+1.1. Para usar el Servicio debes aceptar estos Términos y confirmar que leíste la Política de Privacidad, marcando las casillas que se muestran en la app. Guardamos un registro de esa aceptación (documento, versión, fecha y hora, y dispositivo).
 1.2. Si no estás de acuerdo, no uses el Servicio y desinstala la app.
 
 2. QUIÉN PUEDE USAR GOALUX
@@ -57,7 +57,7 @@ GoalUX es una herramienta para registrar partidos. No es un dispositivo médico 
 10.4. Nada en estos Términos excluye ni limita nuestra responsabilidad por dolo o culpa grave, ni los derechos que la ley te reconoce como consumidor y que no se pueden renunciar (en el Perú, el Código de Protección y Defensa del Consumidor, Ley N.° 29571).
 
 11. CAMBIOS A ESTOS TÉRMINOS
-Podemos actualizar estos Términos. Publicaremos la nueva versión con su fecha. Si el cambio es importante, te lo mostraremos en la app con al menos 15 días de anticipación y te pediremos que lo aceptes; si no lo aceptas, puedes eliminar tu cuenta y cancelar tu suscripción. Las versiones anteriores quedan publicadas en omarrhr.github.io/goalux-legal.
+Podemos actualizar estos Términos. Publicaremos la nueva versión con su fecha, te avisaremos en la app y te pediremos que la aceptes para seguir usándola. Si un cambio te quita funciones o derechos que ya tienes, o te perjudica de otra forma importante, te avisaremos al menos 30 días antes de aplicarlo y, hasta entonces, seguirán valiendo las condiciones anteriores. Los cambios de precio se rigen por el punto 4.7. Si no aceptas, puedes eliminar tu cuenta y cancelar tu suscripción. Las versiones anteriores quedan publicadas en omarrhr.github.io/goalux-legal.
 
 12. RECLAMOS Y SOLUCIÓN DE CONFLICTOS
 12.1. Si tienes un problema, escríbenos primero a goaluxapp@gmail.com. Te respondemos en un máximo de 3 días hábiles y, si es un reclamo, lo resolvemos en un máximo de 15 días hábiles. Si vives en el Perú, también puedes presentar tu reclamo ante el INDECOPI.
